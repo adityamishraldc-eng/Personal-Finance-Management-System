@@ -1,6 +1,7 @@
 # Personal-Finance-Management-System
 A Python based personal finance management system.
-
+## Project Screenshot
+![Project Demo](project-demo.png)
 About the Project
 
 A Python-based Personal Finance Management System designed to manage personal income and expenses.
