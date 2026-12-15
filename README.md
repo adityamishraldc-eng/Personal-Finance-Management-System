@@ -24,7 +24,7 @@ How to Run
 2. Open the project folder.
 3. Run the main Python file:
 
-python main.py
+python personal_finance.py
 
 Author
 
